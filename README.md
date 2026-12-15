@@ -12,6 +12,11 @@ checks every file and keeps a local copy, so it works offline afterwards.
 Anyone can add a block: write one file, open a pull request, the automatic
 check tells you if anything is wrong. See [How to add a block](#how-to-add-a-block).
 
+<div align="center">
+<img src="docs/block-library.png" alt="Block library in KREEKET" width="820">
+<br><sub>The block library in KREEKET – search, country and category filters, channel preview</sub>
+</div>
+
 > 🇨🇿 **Česky:** Bloky kanálů pro program KREEKET. Každý blok je jeden soubor
 > JSON ve složce `blocks/`. Program si je stáhne tlačítkem **Aktualizovat
 > bloky** v knihovně bloků (Dočasný seznam → Načíst blok → Knihovna bloků).
