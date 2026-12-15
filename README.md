@@ -187,6 +187,12 @@ frequencies and the source and someone will turn it into a block.
 - One topic per block; prefer smaller, focused blocks (one airport, one
   service) over huge mixed lists.
 
+## Authors
+
+Maintained by **OK1SIM** with **Claude** (AI by
+[Anthropic](https://www.anthropic.com)) as co-author of the schema,
+validator and initial blocks – and by everyone who contributes a block.
+
 ## Licence
 
 The block data, schema and validator in this repository are released under
