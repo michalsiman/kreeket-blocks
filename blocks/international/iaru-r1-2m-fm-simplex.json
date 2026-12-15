@@ -1,0 +1,387 @@
+{
+  "$schema": "https://raw.githubusercontent.com/michalsiman/kreeket-blocks/main/schema/block.schema.json",
+  "format": "kreeket-block",
+  "version": 1,
+  "name": "2 m FM simplex grid (IARU Region 1)",
+  "description": "All 2 m FM/digital voice simplex channels on the 12.5 kHz raster of the IARU Region 1 band plan. Licence required to transmit.",
+  "i18n": {
+    "cs": {
+      "name": "2 m FM simplex – rastr IARU R1",
+      "description": "Všechny simplexní FM kanály pásma 2 m v rastru 12,5 kHz podle band planu IARU Region 1. Vysílat smí jen držitel licence."
+    },
+    "sk": {
+      "name": "2 m FM simplex – raster IARU R1",
+      "description": "Všetky simplexné FM kanály pásma 2 m v rastri 12,5 kHz podľa band planu IARU Region 1. Vysielať smie len držiteľ licencie."
+    }
+  },
+  "countries": [
+    "CEPT"
+  ],
+  "category": "amateur",
+  "tags": [
+    "iaru",
+    "simplex",
+    "2m"
+  ],
+  "source": "IARU Region 1 VHF/UHF band plan",
+  "channels": [
+    {
+      "name": "145.200",
+      "rx": 145.2,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "2 m FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "2 m FM simplex (IARU R1)",
+        "sk": "2 m FM simplex (IARU R1)"
+      }
+    },
+    {
+      "name": "145.213",
+      "rx": 145.2125,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "2 m FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "2 m FM simplex (IARU R1)",
+        "sk": "2 m FM simplex (IARU R1)"
+      }
+    },
+    {
+      "name": "145.225",
+      "rx": 145.225,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "2 m FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "2 m FM simplex (IARU R1)",
+        "sk": "2 m FM simplex (IARU R1)"
+      }
+    },
+    {
+      "name": "145.238",
+      "rx": 145.2375,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "2 m FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "2 m FM simplex (IARU R1)",
+        "sk": "2 m FM simplex (IARU R1)"
+      }
+    },
+    {
+      "name": "145.250",
+      "rx": 145.25,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "2 m FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "2 m FM simplex (IARU R1)",
+        "sk": "2 m FM simplex (IARU R1)"
+      }
+    },
+    {
+      "name": "145.262",
+      "rx": 145.2625,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "2 m FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "2 m FM simplex (IARU R1)",
+        "sk": "2 m FM simplex (IARU R1)"
+      }
+    },
+    {
+      "name": "145.275",
+      "rx": 145.275,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "2 m FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "2 m FM simplex (IARU R1)",
+        "sk": "2 m FM simplex (IARU R1)"
+      }
+    },
+    {
+      "name": "145.287",
+      "rx": 145.2875,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "2 m FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "2 m FM simplex (IARU R1)",
+        "sk": "2 m FM simplex (IARU R1)"
+      }
+    },
+    {
+      "name": "145.300",
+      "rx": 145.3,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "2 m FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "2 m FM simplex (IARU R1)",
+        "sk": "2 m FM simplex (IARU R1)"
+      }
+    },
+    {
+      "name": "145.312",
+      "rx": 145.3125,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "2 m FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "2 m FM simplex (IARU R1)",
+        "sk": "2 m FM simplex (IARU R1)"
+      }
+    },
+    {
+      "name": "145.325",
+      "rx": 145.325,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "2 m FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "2 m FM simplex (IARU R1)",
+        "sk": "2 m FM simplex (IARU R1)"
+      }
+    },
+    {
+      "name": "145.338",
+      "rx": 145.3375,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "2 m FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "2 m FM simplex (IARU R1)",
+        "sk": "2 m FM simplex (IARU R1)"
+      }
+    },
+    {
+      "name": "145.350",
+      "rx": 145.35,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "2 m FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "2 m FM simplex (IARU R1)",
+        "sk": "2 m FM simplex (IARU R1)"
+      }
+    },
+    {
+      "name": "145.363",
+      "rx": 145.3625,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "2 m FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "2 m FM simplex (IARU R1)",
+        "sk": "2 m FM simplex (IARU R1)"
+      }
+    },
+    {
+      "name": "145.375",
+      "rx": 145.375,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "2 m FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "2 m FM simplex (IARU R1)",
+        "sk": "2 m FM simplex (IARU R1)"
+      }
+    },
+    {
+      "name": "145.387",
+      "rx": 145.3875,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "2 m FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "2 m FM simplex (IARU R1)",
+        "sk": "2 m FM simplex (IARU R1)"
+      }
+    },
+    {
+      "name": "145.400",
+      "rx": 145.4,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "2 m FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "2 m FM simplex (IARU R1)",
+        "sk": "2 m FM simplex (IARU R1)"
+      }
+    },
+    {
+      "name": "145.412",
+      "rx": 145.4125,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "2 m FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "2 m FM simplex (IARU R1)",
+        "sk": "2 m FM simplex (IARU R1)"
+      }
+    },
+    {
+      "name": "145.425",
+      "rx": 145.425,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "2 m FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "2 m FM simplex (IARU R1)",
+        "sk": "2 m FM simplex (IARU R1)"
+      }
+    },
+    {
+      "name": "145.438",
+      "rx": 145.4375,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "2 m FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "2 m FM simplex (IARU R1)",
+        "sk": "2 m FM simplex (IARU R1)"
+      }
+    },
+    {
+      "name": "145.450",
+      "rx": 145.45,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "2 m FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "2 m FM simplex (IARU R1)",
+        "sk": "2 m FM simplex (IARU R1)"
+      }
+    },
+    {
+      "name": "145.463",
+      "rx": 145.4625,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "2 m FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "2 m FM simplex (IARU R1)",
+        "sk": "2 m FM simplex (IARU R1)"
+      }
+    },
+    {
+      "name": "145.475",
+      "rx": 145.475,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "2 m FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "2 m FM simplex (IARU R1)",
+        "sk": "2 m FM simplex (IARU R1)"
+      }
+    },
+    {
+      "name": "145.488",
+      "rx": 145.4875,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "2 m FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "2 m FM simplex (IARU R1)",
+        "sk": "2 m FM simplex (IARU R1)"
+      }
+    },
+    {
+      "name": "145.500",
+      "rx": 145.5,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "2 m FM calling channel (IARU R1)",
+      "comment_i18n": {
+        "cs": "2 m FM volací kanál (IARU R1)",
+        "sk": "2 m FM volací kanál (IARU R1)"
+      }
+    },
+    {
+      "name": "145.512",
+      "rx": 145.5125,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "2 m FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "2 m FM simplex (IARU R1)",
+        "sk": "2 m FM simplex (IARU R1)"
+      }
+    },
+    {
+      "name": "145.525",
+      "rx": 145.525,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "2 m FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "2 m FM simplex (IARU R1)",
+        "sk": "2 m FM simplex (IARU R1)"
+      }
+    },
+    {
+      "name": "145.537",
+      "rx": 145.5375,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "2 m FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "2 m FM simplex (IARU R1)",
+        "sk": "2 m FM simplex (IARU R1)"
+      }
+    },
+    {
+      "name": "145.550",
+      "rx": 145.55,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "2 m FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "2 m FM simplex (IARU R1)",
+        "sk": "2 m FM simplex (IARU R1)"
+      }
+    },
+    {
+      "name": "145.562",
+      "rx": 145.5625,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "2 m FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "2 m FM simplex (IARU R1)",
+        "sk": "2 m FM simplex (IARU R1)"
+      }
+    },
+    {
+      "name": "145.575",
+      "rx": 145.575,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "2 m FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "2 m FM simplex (IARU R1)",
+        "sk": "2 m FM simplex (IARU R1)"
+      }
+    },
+    {
+      "name": "145.588",
+      "rx": 145.5875,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "2 m FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "2 m FM simplex (IARU R1)",
+        "sk": "2 m FM simplex (IARU R1)"
+      }
+    }
+  ],
+  "author": {
+    "name": "OK1SIM",
+    "contact": "https://github.com/michalsiman"
+  },
+  "created": "2026-12-15",
+  "updated": "2026-12-15"
+}

@@ -1,0 +1,71 @@
+{
+  "$schema": "https://raw.githubusercontent.com/michalsiman/kreeket-blocks/main/schema/block.schema.json",
+  "format": "kreeket-block",
+  "version": 1,
+  "name": "Czech fire service HZS – national analogue channels (listen only)",
+  "description": "Nationwide analogue channels of the Czech fire and rescue service (169 MHz, NFM). The service runs mainly on the digital Pegas network; analogue is a backup and for volunteer units. Listen only. Verify against current regulations.",
+  "i18n": {
+    "cs": {
+      "name": "Hasiči HZS ČR – celostátní analogové kanály (jen poslech)",
+      "description": "Celostátní analogové kanály HZS ČR (169 MHz, NFM). HZS jede primárně digitálně (síť Pegas), analog je záloha a spojení s jednotkami SDH. Jen poslech. Ověřte proti aktuálnímu Řádu rádiových komunikací HZS ČR."
+    },
+    "sk": {
+      "name": "Hasiči HZS ČR – celoštátne analógové kanály (len počúvanie)",
+      "description": "Celoštátne analógové kanály HZS ČR (169 MHz, NFM). HZS ide primárne digitálne (sieť Pegas), analóg je záloha a spojenie s jednotkami SDH. Len počúvanie."
+    }
+  },
+  "countries": [
+    "CZ"
+  ],
+  "category": "emergency",
+  "tags": [
+    "hzs",
+    "hasici",
+    "fire",
+    "izs"
+  ],
+  "channels": [
+    {
+      "name": "HZS K",
+      "rx": 169.225,
+      "mode": "NFM",
+      "rx_only": true,
+      "bandwidth": 12.5,
+      "comment": "Czech fire service – Operational channel K (primary, fire units). LISTEN ONLY.",
+      "comment_i18n": {
+        "cs": "HZS ČR – Zásahový kanál K (primární, jednotky PO). JEN POSLECH, nevysílat!",
+        "sk": "HZS ČR – Zásahový kanál K (primárny, jednotky PO). LEN POČÚVANIE, nevysielať!"
+      }
+    },
+    {
+      "name": "HZS N",
+      "rx": 169.325,
+      "mode": "NFM",
+      "rx_only": true,
+      "bandwidth": 12.5,
+      "comment": "Czech fire service – Operational channel N (secondary). LISTEN ONLY.",
+      "comment_i18n": {
+        "cs": "HZS ČR – Zásahový kanál N (sekundární). JEN POSLECH, nevysílat!",
+        "sk": "HZS ČR – Zásahový kanál N (sekundárny). LEN POČÚVANIE, nevysielať!"
+      }
+    },
+    {
+      "name": "HZS I",
+      "rx": 169.175,
+      "mode": "NFM",
+      "rx_only": true,
+      "bandwidth": 12.5,
+      "comment": "Czech fire service – Coordination channel I (rescue system, aircraft/helicopters). LISTEN ONLY.",
+      "comment_i18n": {
+        "cs": "HZS ČR – Součinnostní kanál I (IZS, letadla/vrtulníky). JEN POSLECH, nevysílat!",
+        "sk": "HZS ČR – Súčinnostný kanál I (IZS, lietadlá/vrtuľníky). LEN POČÚVANIE, nevysielať!"
+      }
+    }
+  ],
+  "author": {
+    "name": "OK1SIM",
+    "contact": "https://github.com/michalsiman"
+  },
+  "created": "2026-12-15",
+  "updated": "2026-12-15"
+}

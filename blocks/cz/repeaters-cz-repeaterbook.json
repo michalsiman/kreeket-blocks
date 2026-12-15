@@ -1,0 +1,39 @@
+{
+  "$schema": "https://raw.githubusercontent.com/michalsiman/kreeket-blocks/main/schema/block.schema.json",
+  "format": "kreeket-block",
+  "version": 1,
+  "name": "Repeaters – Czech Republic (online, RepeaterBook)",
+  "description": "Live repeater list for Czech Republic from RepeaterBook, including coordinates. Needs your personal RepeaterBook token (Settings → Repeaters).",
+  "i18n": {
+    "cs": {
+      "name": "Převaděče – Česko (online, RepeaterBook)",
+      "description": "Aktuální seznam převaděčů – Česko – z RepeaterBooku, včetně souřadnic. Potřebuje váš osobní RepeaterBook token (Nastavení → Převaděče)."
+    },
+    "sk": {
+      "name": "Prevádzače – Česko (online, RepeaterBook)",
+      "description": "Aktuálny zoznam prevádzačov – Česko – z RepeaterBooku, vrátane súradníc. Potrebuje váš osobný RepeaterBook token (Nastavenia → Prevádzače)."
+    }
+  },
+  "countries": [
+    "CZ"
+  ],
+  "category": "repeater",
+  "tags": [
+    "repeaters",
+    "repeaterbook",
+    "online"
+  ],
+  "source": "https://www.repeaterbook.com",
+  "dynamic": {
+    "provider": "repeaterbook",
+    "params": {
+      "country": "Czech Republic"
+    }
+  },
+  "author": {
+    "name": "OK1SIM",
+    "contact": "https://github.com/michalsiman"
+  },
+  "created": "2026-12-15",
+  "updated": "2026-12-15"
+}

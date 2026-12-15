@@ -1,0 +1,200 @@
+{
+  "$schema": "https://raw.githubusercontent.com/michalsiman/kreeket-blocks/main/schema/block.schema.json",
+  "format": "kreeket-block",
+  "version": 1,
+  "name": "70 cm FM simplex grid (IARU Region 1)",
+  "description": "All 70 cm FM/digital voice simplex channels on the 12.5 kHz raster of the IARU Region 1 band plan. Licence required to transmit.",
+  "i18n": {
+    "cs": {
+      "name": "70 cm FM simplex – rastr IARU R1",
+      "description": "Všechny simplexní FM kanály pásma 70 cm v rastru 12,5 kHz podle band planu IARU Region 1. Vysílat smí jen držitel licence."
+    },
+    "sk": {
+      "name": "70 cm FM simplex – raster IARU R1",
+      "description": "Všetky simplexné FM kanály pásma 70 cm v rastri 12,5 kHz podľa band planu IARU Region 1. Vysielať smie len držiteľ licencie."
+    }
+  },
+  "countries": [
+    "CEPT"
+  ],
+  "category": "amateur",
+  "tags": [
+    "iaru",
+    "simplex",
+    "70cm"
+  ],
+  "source": "IARU Region 1 VHF/UHF band plan",
+  "channels": [
+    {
+      "name": "433.400",
+      "rx": 433.4,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "70 cm FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "70 cm FM simplex (IARU R1)",
+        "sk": "70 cm FM simplex (IARU R1)"
+      }
+    },
+    {
+      "name": "433.413",
+      "rx": 433.4125,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "70 cm FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "70 cm FM simplex (IARU R1)",
+        "sk": "70 cm FM simplex (IARU R1)"
+      }
+    },
+    {
+      "name": "433.425",
+      "rx": 433.425,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "70 cm FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "70 cm FM simplex (IARU R1)",
+        "sk": "70 cm FM simplex (IARU R1)"
+      }
+    },
+    {
+      "name": "433.438",
+      "rx": 433.4375,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "70 cm FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "70 cm FM simplex (IARU R1)",
+        "sk": "70 cm FM simplex (IARU R1)"
+      }
+    },
+    {
+      "name": "433.450",
+      "rx": 433.45,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "70 cm FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "70 cm FM simplex (IARU R1)",
+        "sk": "70 cm FM simplex (IARU R1)"
+      }
+    },
+    {
+      "name": "433.462",
+      "rx": 433.4625,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "70 cm FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "70 cm FM simplex (IARU R1)",
+        "sk": "70 cm FM simplex (IARU R1)"
+      }
+    },
+    {
+      "name": "433.475",
+      "rx": 433.475,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "70 cm FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "70 cm FM simplex (IARU R1)",
+        "sk": "70 cm FM simplex (IARU R1)"
+      }
+    },
+    {
+      "name": "433.488",
+      "rx": 433.4875,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "70 cm FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "70 cm FM simplex (IARU R1)",
+        "sk": "70 cm FM simplex (IARU R1)"
+      }
+    },
+    {
+      "name": "433.500",
+      "rx": 433.5,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "70 cm FM calling channel (IARU R1)",
+      "comment_i18n": {
+        "cs": "70 cm FM volací kanál (IARU R1)",
+        "sk": "70 cm FM volací kanál (IARU R1)"
+      }
+    },
+    {
+      "name": "433.512",
+      "rx": 433.5125,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "70 cm FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "70 cm FM simplex (IARU R1)",
+        "sk": "70 cm FM simplex (IARU R1)"
+      }
+    },
+    {
+      "name": "433.525",
+      "rx": 433.525,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "70 cm FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "70 cm FM simplex (IARU R1)",
+        "sk": "70 cm FM simplex (IARU R1)"
+      }
+    },
+    {
+      "name": "433.538",
+      "rx": 433.5375,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "70 cm FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "70 cm FM simplex (IARU R1)",
+        "sk": "70 cm FM simplex (IARU R1)"
+      }
+    },
+    {
+      "name": "433.550",
+      "rx": 433.55,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "70 cm FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "70 cm FM simplex (IARU R1)",
+        "sk": "70 cm FM simplex (IARU R1)"
+      }
+    },
+    {
+      "name": "433.562",
+      "rx": 433.5625,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "70 cm FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "70 cm FM simplex (IARU R1)",
+        "sk": "70 cm FM simplex (IARU R1)"
+      }
+    },
+    {
+      "name": "433.575",
+      "rx": 433.575,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "70 cm FM simplex (IARU R1)",
+      "comment_i18n": {
+        "cs": "70 cm FM simplex (IARU R1)",
+        "sk": "70 cm FM simplex (IARU R1)"
+      }
+    }
+  ],
+  "author": {
+    "name": "OK1SIM",
+    "contact": "https://github.com/michalsiman"
+  },
+  "created": "2026-12-15",
+  "updated": "2026-12-15"
+}

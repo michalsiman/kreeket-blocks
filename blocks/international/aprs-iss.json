@@ -1,0 +1,76 @@
+{
+  "$schema": "https://raw.githubusercontent.com/michalsiman/kreeket-blocks/main/schema/block.schema.json",
+  "format": "kreeket-block",
+  "version": 1,
+  "name": "APRS & ISS (Europe)",
+  "description": "European APRS frequencies and the International Space Station (APRS digipeater, SSTV/voice downlink).",
+  "i18n": {
+    "cs": {
+      "name": "APRS a ISS (Evropa)",
+      "description": "Evropské APRS kmitočty a Mezinárodní vesmírná stanice (APRS digipeater, SSTV/hlasový downlink)."
+    },
+    "sk": {
+      "name": "APRS a ISS (Európa)",
+      "description": "Európske APRS frekvencie a Medzinárodná vesmírna stanica (APRS digipeater, SSTV/hlasový downlink)."
+    }
+  },
+  "countries": [
+    "CEPT"
+  ],
+  "category": "satellite",
+  "tags": [
+    "aprs",
+    "iss",
+    "packet",
+    "sstv"
+  ],
+  "channels": [
+    {
+      "name": "APRS 2m EU",
+      "rx": 144.8,
+      "mode": "FM",
+      "comment": "APRS 2 m – Europe (1200 bd)",
+      "comment_i18n": {
+        "cs": "APRS 2 m – Evropa (1200 bd)",
+        "sk": "APRS 2 m – Európa (1200 bd)"
+      }
+    },
+    {
+      "name": "APRS 70cm",
+      "rx": 432.5,
+      "mode": "FM",
+      "comment": "APRS 70 cm – Europe (1200 bd)",
+      "comment_i18n": {
+        "cs": "APRS 70 cm – Evropa (1200 bd)",
+        "sk": "APRS 70 cm – Európa (1200 bd)"
+      }
+    },
+    {
+      "name": "ISS APRS",
+      "rx": 145.825,
+      "mode": "FM",
+      "comment": "APRS via ISS – digipeater (1200 bd)",
+      "comment_i18n": {
+        "cs": "APRS přes ISS – digipeater (1200 bd)",
+        "sk": "APRS cez ISS – digipeater (1200 bd)"
+      }
+    },
+    {
+      "name": "ISS SSTV",
+      "rx": 145.8,
+      "mode": "FM",
+      "rx_only": true,
+      "comment": "ISS SSTV / voice downlink – listen only",
+      "comment_i18n": {
+        "cs": "ISS SSTV / hlasový downlink – jen poslech",
+        "sk": "ISS SSTV / hlasový downlink – len počúvanie"
+      }
+    }
+  ],
+  "author": {
+    "name": "OK1SIM",
+    "contact": "https://github.com/michalsiman"
+  },
+  "created": "2026-12-15",
+  "updated": "2026-12-15"
+}

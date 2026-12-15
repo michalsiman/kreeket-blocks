@@ -1,0 +1,136 @@
+{
+  "$schema": "https://raw.githubusercontent.com/michalsiman/kreeket-blocks/main/schema/block.schema.json",
+  "format": "kreeket-block",
+  "version": 1,
+  "name": "Amateur calling & popular simplex (2 m / 70 cm)",
+  "description": "FM calling channels and commonly used simplex frequencies on 2 m and 70 cm (IARU Region 1). Transmitting requires an amateur radio licence.",
+  "i18n": {
+    "cs": {
+      "name": "Radioamatéři – volací a simplexní kanály (2 m / 70 cm)",
+      "description": "FM volací kanály a často používané simplexní kmitočty na 2 m a 70 cm (IARU Region 1). Vysílat smí jen držitel radioamatérské licence."
+    },
+    "sk": {
+      "name": "Rádioamatéri – volacie a simplexné kanály (2 m / 70 cm)",
+      "description": "FM volacie kanály a často používané simplexné frekvencie na 2 m a 70 cm (IARU Region 1). Vysielať smie len držiteľ rádioamatérskej licencie."
+    }
+  },
+  "countries": [
+    "CEPT"
+  ],
+  "category": "amateur",
+  "tags": [
+    "iaru",
+    "simplex",
+    "calling",
+    "2m",
+    "70cm"
+  ],
+  "source": "IARU Region 1 VHF/UHF band plan",
+  "channels": [
+    {
+      "name": "Call 2m",
+      "rx": 145.5,
+      "mode": "FM",
+      "bandwidth": 25,
+      "comment": "2 m FM calling channel (S20)",
+      "comment_i18n": {
+        "cs": "2m FM volací kanál (S20)",
+        "sk": "2m FM volací kanál (S20)"
+      }
+    },
+    {
+      "name": "2m simplex",
+      "rx": 145.2875,
+      "mode": "FM",
+      "bandwidth": 25,
+      "comment": "2m FM simplex",
+      "comment_i18n": {
+        "cs": "2m FM simplex",
+        "sk": "2m FM simplex"
+      }
+    },
+    {
+      "name": "2m simplex",
+      "rx": 145.3125,
+      "mode": "FM",
+      "bandwidth": 25,
+      "comment": "2m FM simplex",
+      "comment_i18n": {
+        "cs": "2m FM simplex",
+        "sk": "2m FM simplex"
+      }
+    },
+    {
+      "name": "2m simplex",
+      "rx": 145.5625,
+      "mode": "FM",
+      "bandwidth": 25,
+      "comment": "2m FM simplex",
+      "comment_i18n": {
+        "cs": "2m FM simplex",
+        "sk": "2m FM simplex"
+      }
+    },
+    {
+      "name": "2m simplex",
+      "rx": 145.5875,
+      "mode": "FM",
+      "bandwidth": 25,
+      "comment": "2m FM simplex",
+      "comment_i18n": {
+        "cs": "2m FM simplex",
+        "sk": "2m FM simplex"
+      }
+    },
+    {
+      "name": "Call 70cm",
+      "rx": 433.5,
+      "mode": "FM",
+      "bandwidth": 25,
+      "comment": "70 cm FM calling channel",
+      "comment_i18n": {
+        "cs": "70cm FM volací kanál",
+        "sk": "70cm FM volací kanál"
+      }
+    },
+    {
+      "name": "70cm simplex",
+      "rx": 433.4,
+      "mode": "FM",
+      "bandwidth": 25,
+      "comment": "70cm FM simplex",
+      "comment_i18n": {
+        "cs": "70cm FM simplex",
+        "sk": "70cm FM simplex"
+      }
+    },
+    {
+      "name": "70cm simplex",
+      "rx": 433.45,
+      "mode": "FM",
+      "bandwidth": 25,
+      "comment": "70cm FM simplex",
+      "comment_i18n": {
+        "cs": "70cm FM simplex",
+        "sk": "70cm FM simplex"
+      }
+    },
+    {
+      "name": "70cm simplex",
+      "rx": 433.475,
+      "mode": "FM",
+      "bandwidth": 25,
+      "comment": "70cm FM simplex",
+      "comment_i18n": {
+        "cs": "70cm FM simplex",
+        "sk": "70cm FM simplex"
+      }
+    }
+  ],
+  "author": {
+    "name": "OK1SIM",
+    "contact": "https://github.com/michalsiman"
+  },
+  "created": "2026-12-15",
+  "updated": "2026-12-15"
+}

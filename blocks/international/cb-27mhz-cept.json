@@ -1,0 +1,475 @@
+{
+  "$schema": "https://raw.githubusercontent.com/michalsiman/kreeket-blocks/main/schema/block.schema.json",
+  "format": "kreeket-block",
+  "version": 1,
+  "name": "CB 27 MHz (40 channels, CEPT)",
+  "description": "Citizens band 26.965–27.405 MHz, 40 channels of the harmonised CEPT plan, FM, 4 W. Most VHF/UHF handhelds cannot tune 27 MHz.",
+  "i18n": {
+    "cs": {
+      "name": "CB 27 MHz (40 kanálů, CEPT)",
+      "description": "Občanské pásmo 26,965–27,405 MHz, 40 kanálů harmonizovaného plánu CEPT, FM, 4 W. Běžné VKV/UKV radiostanice 27 MHz neumí."
+    },
+    "sk": {
+      "name": "CB 27 MHz (40 kanálov, CEPT)",
+      "description": "Občianske pásmo 26,965–27,405 MHz, 40 kanálov harmonizovaného plánu CEPT, FM, 4 W. Bežné VKV/UKV rádiostanice 27 MHz nevedia."
+    }
+  },
+  "countries": [
+    "CEPT"
+  ],
+  "category": "cb",
+  "tags": [
+    "cb",
+    "27mhz",
+    "licence-free"
+  ],
+  "source": "ECC Decision (11)03",
+  "channels": [
+    {
+      "name": "CB 1",
+      "rx": 26.965,
+      "mode": "FM",
+      "power": 4,
+      "comment": "CB – citizens band (licence-free)",
+      "comment_i18n": {
+        "cs": "CB – občanské pásmo (volné pro veřejnost)",
+        "sk": "CB – občianske pásmo (voľné pre verejnosť)"
+      }
+    },
+    {
+      "name": "CB 2",
+      "rx": 26.975,
+      "mode": "FM",
+      "power": 4,
+      "comment": "CB – citizens band (licence-free)",
+      "comment_i18n": {
+        "cs": "CB – občanské pásmo (volné pro veřejnost)",
+        "sk": "CB – občianske pásmo (voľné pre verejnosť)"
+      }
+    },
+    {
+      "name": "CB 3",
+      "rx": 26.985,
+      "mode": "FM",
+      "power": 4,
+      "comment": "CB – citizens band (licence-free)",
+      "comment_i18n": {
+        "cs": "CB – občanské pásmo (volné pro veřejnost)",
+        "sk": "CB – občianske pásmo (voľné pre verejnosť)"
+      }
+    },
+    {
+      "name": "CB 4",
+      "rx": 27.005,
+      "mode": "FM",
+      "power": 4,
+      "comment": "CB – citizens band (licence-free)",
+      "comment_i18n": {
+        "cs": "CB – občanské pásmo (volné pro veřejnost)",
+        "sk": "CB – občianske pásmo (voľné pre verejnosť)"
+      }
+    },
+    {
+      "name": "CB 5",
+      "rx": 27.015,
+      "mode": "FM",
+      "power": 4,
+      "comment": "CB – citizens band (licence-free)",
+      "comment_i18n": {
+        "cs": "CB – občanské pásmo (volné pro veřejnost)",
+        "sk": "CB – občianske pásmo (voľné pre verejnosť)"
+      }
+    },
+    {
+      "name": "CB 6",
+      "rx": 27.025,
+      "mode": "FM",
+      "power": 4,
+      "comment": "CB – citizens band (licence-free)",
+      "comment_i18n": {
+        "cs": "CB – občanské pásmo (volné pro veřejnost)",
+        "sk": "CB – občianske pásmo (voľné pre verejnosť)"
+      }
+    },
+    {
+      "name": "CB 7",
+      "rx": 27.035,
+      "mode": "FM",
+      "power": 4,
+      "comment": "CB – citizens band (licence-free)",
+      "comment_i18n": {
+        "cs": "CB – občanské pásmo (volné pro veřejnost)",
+        "sk": "CB – občianske pásmo (voľné pre verejnosť)"
+      }
+    },
+    {
+      "name": "CB 8",
+      "rx": 27.055,
+      "mode": "FM",
+      "power": 4,
+      "comment": "CB – citizens band (licence-free)",
+      "comment_i18n": {
+        "cs": "CB – občanské pásmo (volné pro veřejnost)",
+        "sk": "CB – občianske pásmo (voľné pre verejnosť)"
+      }
+    },
+    {
+      "name": "CB 9",
+      "rx": 27.065,
+      "mode": "FM",
+      "power": 4,
+      "comment": "CB channel 9 – emergency",
+      "comment_i18n": {
+        "cs": "CB kanál 9 – tísňové volání",
+        "sk": "CB kanál 9 – tiesňové volanie"
+      }
+    },
+    {
+      "name": "CB 10",
+      "rx": 27.075,
+      "mode": "FM",
+      "power": 4,
+      "comment": "CB – citizens band (licence-free)",
+      "comment_i18n": {
+        "cs": "CB – občanské pásmo (volné pro veřejnost)",
+        "sk": "CB – občianske pásmo (voľné pre verejnosť)"
+      }
+    },
+    {
+      "name": "CB 11",
+      "rx": 27.085,
+      "mode": "FM",
+      "power": 4,
+      "comment": "CB – citizens band (licence-free)",
+      "comment_i18n": {
+        "cs": "CB – občanské pásmo (volné pro veřejnost)",
+        "sk": "CB – občianske pásmo (voľné pre verejnosť)"
+      }
+    },
+    {
+      "name": "CB 12",
+      "rx": 27.105,
+      "mode": "FM",
+      "power": 4,
+      "comment": "CB – citizens band (licence-free)",
+      "comment_i18n": {
+        "cs": "CB – občanské pásmo (volné pro veřejnost)",
+        "sk": "CB – občianske pásmo (voľné pre verejnosť)"
+      }
+    },
+    {
+      "name": "CB 13",
+      "rx": 27.115,
+      "mode": "FM",
+      "power": 4,
+      "comment": "CB – citizens band (licence-free)",
+      "comment_i18n": {
+        "cs": "CB – občanské pásmo (volné pro veřejnost)",
+        "sk": "CB – občianske pásmo (voľné pre verejnosť)"
+      }
+    },
+    {
+      "name": "CB 14",
+      "rx": 27.125,
+      "mode": "FM",
+      "power": 4,
+      "comment": "CB – citizens band (licence-free)",
+      "comment_i18n": {
+        "cs": "CB – občanské pásmo (volné pro veřejnost)",
+        "sk": "CB – občianske pásmo (voľné pre verejnosť)"
+      }
+    },
+    {
+      "name": "CB 15",
+      "rx": 27.135,
+      "mode": "FM",
+      "power": 4,
+      "comment": "CB – citizens band (licence-free)",
+      "comment_i18n": {
+        "cs": "CB – občanské pásmo (volné pro veřejnost)",
+        "sk": "CB – občianske pásmo (voľné pre verejnosť)"
+      }
+    },
+    {
+      "name": "CB 16",
+      "rx": 27.155,
+      "mode": "FM",
+      "power": 4,
+      "comment": "CB – citizens band (licence-free)",
+      "comment_i18n": {
+        "cs": "CB – občanské pásmo (volné pro veřejnost)",
+        "sk": "CB – občianske pásmo (voľné pre verejnosť)"
+      }
+    },
+    {
+      "name": "CB 17",
+      "rx": 27.165,
+      "mode": "FM",
+      "power": 4,
+      "comment": "CB – citizens band (licence-free)",
+      "comment_i18n": {
+        "cs": "CB – občanské pásmo (volné pro veřejnost)",
+        "sk": "CB – občianske pásmo (voľné pre verejnosť)"
+      }
+    },
+    {
+      "name": "CB 18",
+      "rx": 27.175,
+      "mode": "FM",
+      "power": 4,
+      "comment": "CB – citizens band (licence-free)",
+      "comment_i18n": {
+        "cs": "CB – občanské pásmo (volné pro veřejnost)",
+        "sk": "CB – občianske pásmo (voľné pre verejnosť)"
+      }
+    },
+    {
+      "name": "CB 19",
+      "rx": 27.185,
+      "mode": "FM",
+      "power": 4,
+      "comment": "CB channel 19 – road traffic",
+      "comment_i18n": {
+        "cs": "CB kanál 19 – silniční provoz",
+        "sk": "CB kanál 19 – cestná premávka"
+      }
+    },
+    {
+      "name": "CB 20",
+      "rx": 27.205,
+      "mode": "FM",
+      "power": 4,
+      "comment": "CB – citizens band (licence-free)",
+      "comment_i18n": {
+        "cs": "CB – občanské pásmo (volné pro veřejnost)",
+        "sk": "CB – občianske pásmo (voľné pre verejnosť)"
+      }
+    },
+    {
+      "name": "CB 21",
+      "rx": 27.215,
+      "mode": "FM",
+      "power": 4,
+      "comment": "CB – citizens band (licence-free)",
+      "comment_i18n": {
+        "cs": "CB – občanské pásmo (volné pro veřejnost)",
+        "sk": "CB – občianske pásmo (voľné pre verejnosť)"
+      }
+    },
+    {
+      "name": "CB 22",
+      "rx": 27.225,
+      "mode": "FM",
+      "power": 4,
+      "comment": "CB – citizens band (licence-free)",
+      "comment_i18n": {
+        "cs": "CB – občanské pásmo (volné pro veřejnost)",
+        "sk": "CB – občianske pásmo (voľné pre verejnosť)"
+      }
+    },
+    {
+      "name": "CB 23",
+      "rx": 27.255,
+      "mode": "FM",
+      "power": 4,
+      "comment": "CB – citizens band (licence-free)",
+      "comment_i18n": {
+        "cs": "CB – občanské pásmo (volné pro veřejnost)",
+        "sk": "CB – občianske pásmo (voľné pre verejnosť)"
+      }
+    },
+    {
+      "name": "CB 24",
+      "rx": 27.235,
+      "mode": "FM",
+      "power": 4,
+      "comment": "CB – citizens band (licence-free)",
+      "comment_i18n": {
+        "cs": "CB – občanské pásmo (volné pro veřejnost)",
+        "sk": "CB – občianske pásmo (voľné pre verejnosť)"
+      }
+    },
+    {
+      "name": "CB 25",
+      "rx": 27.245,
+      "mode": "FM",
+      "power": 4,
+      "comment": "CB – citizens band (licence-free)",
+      "comment_i18n": {
+        "cs": "CB – občanské pásmo (volné pro veřejnost)",
+        "sk": "CB – občianske pásmo (voľné pre verejnosť)"
+      }
+    },
+    {
+      "name": "CB 26",
+      "rx": 27.265,
+      "mode": "FM",
+      "power": 4,
+      "comment": "CB – citizens band (licence-free)",
+      "comment_i18n": {
+        "cs": "CB – občanské pásmo (volné pro veřejnost)",
+        "sk": "CB – občianske pásmo (voľné pre verejnosť)"
+      }
+    },
+    {
+      "name": "CB 27",
+      "rx": 27.275,
+      "mode": "FM",
+      "power": 4,
+      "comment": "CB – citizens band (licence-free)",
+      "comment_i18n": {
+        "cs": "CB – občanské pásmo (volné pro veřejnost)",
+        "sk": "CB – občianske pásmo (voľné pre verejnosť)"
+      }
+    },
+    {
+      "name": "CB 28",
+      "rx": 27.285,
+      "mode": "FM",
+      "power": 4,
+      "comment": "CB – citizens band (licence-free)",
+      "comment_i18n": {
+        "cs": "CB – občanské pásmo (volné pro veřejnost)",
+        "sk": "CB – občianske pásmo (voľné pre verejnosť)"
+      }
+    },
+    {
+      "name": "CB 29",
+      "rx": 27.295,
+      "mode": "FM",
+      "power": 4,
+      "comment": "CB – citizens band (licence-free)",
+      "comment_i18n": {
+        "cs": "CB – občanské pásmo (volné pro veřejnost)",
+        "sk": "CB – občianske pásmo (voľné pre verejnosť)"
+      }
+    },
+    {
+      "name": "CB 30",
+      "rx": 27.305,
+      "mode": "FM",
+      "power": 4,
+      "comment": "CB – citizens band (licence-free)",
+      "comment_i18n": {
+        "cs": "CB – občanské pásmo (volné pro veřejnost)",
+        "sk": "CB – občianske pásmo (voľné pre verejnosť)"
+      }
+    },
+    {
+      "name": "CB 31",
+      "rx": 27.315,
+      "mode": "FM",
+      "power": 4,
+      "comment": "CB – citizens band (licence-free)",
+      "comment_i18n": {
+        "cs": "CB – občanské pásmo (volné pro veřejnost)",
+        "sk": "CB – občianske pásmo (voľné pre verejnosť)"
+      }
+    },
+    {
+      "name": "CB 32",
+      "rx": 27.325,
+      "mode": "FM",
+      "power": 4,
+      "comment": "CB – citizens band (licence-free)",
+      "comment_i18n": {
+        "cs": "CB – občanské pásmo (volné pro veřejnost)",
+        "sk": "CB – občianske pásmo (voľné pre verejnosť)"
+      }
+    },
+    {
+      "name": "CB 33",
+      "rx": 27.335,
+      "mode": "FM",
+      "power": 4,
+      "comment": "CB – citizens band (licence-free)",
+      "comment_i18n": {
+        "cs": "CB – občanské pásmo (volné pro veřejnost)",
+        "sk": "CB – občianske pásmo (voľné pre verejnosť)"
+      }
+    },
+    {
+      "name": "CB 34",
+      "rx": 27.345,
+      "mode": "FM",
+      "power": 4,
+      "comment": "CB – citizens band (licence-free)",
+      "comment_i18n": {
+        "cs": "CB – občanské pásmo (volné pro veřejnost)",
+        "sk": "CB – občianske pásmo (voľné pre verejnosť)"
+      }
+    },
+    {
+      "name": "CB 35",
+      "rx": 27.355,
+      "mode": "FM",
+      "power": 4,
+      "comment": "CB – citizens band (licence-free)",
+      "comment_i18n": {
+        "cs": "CB – občanské pásmo (volné pro veřejnost)",
+        "sk": "CB – občianske pásmo (voľné pre verejnosť)"
+      }
+    },
+    {
+      "name": "CB 36",
+      "rx": 27.365,
+      "mode": "FM",
+      "power": 4,
+      "comment": "CB – citizens band (licence-free)",
+      "comment_i18n": {
+        "cs": "CB – občanské pásmo (volné pro veřejnost)",
+        "sk": "CB – občianske pásmo (voľné pre verejnosť)"
+      }
+    },
+    {
+      "name": "CB 37",
+      "rx": 27.375,
+      "mode": "FM",
+      "power": 4,
+      "comment": "CB – citizens band (licence-free)",
+      "comment_i18n": {
+        "cs": "CB – občanské pásmo (volné pro veřejnost)",
+        "sk": "CB – občianske pásmo (voľné pre verejnosť)"
+      }
+    },
+    {
+      "name": "CB 38",
+      "rx": 27.385,
+      "mode": "FM",
+      "power": 4,
+      "comment": "CB – citizens band (licence-free)",
+      "comment_i18n": {
+        "cs": "CB – občanské pásmo (volné pro veřejnost)",
+        "sk": "CB – občianske pásmo (voľné pre verejnosť)"
+      }
+    },
+    {
+      "name": "CB 39",
+      "rx": 27.395,
+      "mode": "FM",
+      "power": 4,
+      "comment": "CB – citizens band (licence-free)",
+      "comment_i18n": {
+        "cs": "CB – občanské pásmo (volné pro veřejnost)",
+        "sk": "CB – občianske pásmo (voľné pre verejnosť)"
+      }
+    },
+    {
+      "name": "CB 40",
+      "rx": 27.405,
+      "mode": "FM",
+      "power": 4,
+      "comment": "CB – citizens band (licence-free)",
+      "comment_i18n": {
+        "cs": "CB – občanské pásmo (volné pro veřejnost)",
+        "sk": "CB – občianske pásmo (voľné pre verejnosť)"
+      }
+    }
+  ],
+  "author": {
+    "name": "OK1SIM",
+    "contact": "https://github.com/michalsiman"
+  },
+  "created": "2026-12-15",
+  "updated": "2026-12-15"
+}

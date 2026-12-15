@@ -1,0 +1,181 @@
+{
+  "$schema": "https://raw.githubusercontent.com/michalsiman/kreeket-blocks/main/schema/block.schema.json",
+  "format": "kreeket-block",
+  "version": 1,
+  "name": "Croatia – marine coast stations (listen only)",
+  "description": "Channels on which the Croatian coast radio stations (Rijeka, Split, Dubrovnik Radio) transmit: port traffic, safety messages and regular weather forecasts in Croatian and English. Coast-TX side of duplex channels (160.6–162.025 MHz). Listen only.",
+  "i18n": {
+    "cs": {
+      "name": "Chorvatsko – pobřežní námořní stanice (jen poslech)",
+      "description": "Kanály, na kterých vysílají chorvatské pobřežní radiostanice (Rijeka, Split, Dubrovnik Radio): přístavní provoz, bezpečnostní zprávy a pravidelné předpovědi počasí chorvatsky a anglicky. Pobřežní strana duplexních kanálů (160,6–162,025 MHz). Jen poslech."
+    },
+    "sk": {
+      "name": "Chorvátsko – pobrežné námorné stanice (len počúvanie)",
+      "description": "Kanály, na ktorých vysielajú chorvátske pobrežné rádiostanice (Rijeka, Split, Dubrovnik Radio): prístavná prevádzka, bezpečnostné správy a pravidelné predpovede počasia po chorvátsky a anglicky. Pobrežná strana duplexných kanálov (160,6–162,025 MHz). Len počúvanie."
+    }
+  },
+  "countries": [
+    "HR"
+  ],
+  "category": "marine",
+  "tags": [
+    "marine",
+    "coast",
+    "weather",
+    "meteo",
+    "plovput",
+    "adriatic"
+  ],
+  "source": "https://www.plovput.hr",
+  "channels": [
+    {
+      "name": "Coast 04",
+      "rx": 160.8,
+      "mode": "FM",
+      "rx_only": true,
+      "bandwidth": 25,
+      "location": "Rijeka, Dubrovnik Radio",
+      "comment": "Croatian coast station Rijeka, Dubrovnik Radio – ch 04 (coast TX), port traffic + weather/MSI. LISTEN ONLY.",
+      "comment_i18n": {
+        "cs": "Pobřežní stanice Rijeka, Dubrovnik Radio – kanál 04 (coast TX), přístavy + počasí/MSI. JEN POSLECH!",
+        "sk": "Pobrežná stanica Rijeka, Dubrovnik Radio – kanál 04 (coast TX), prístavy + počasie/MSI. LEN POČÚVANIE!"
+      }
+    },
+    {
+      "name": "Coast 07",
+      "rx": 160.95,
+      "mode": "FM",
+      "rx_only": true,
+      "bandwidth": 25,
+      "location": "Split, Dubrovnik Radio",
+      "comment": "Croatian coast station Split, Dubrovnik Radio – ch 07 (coast TX), port traffic + weather/MSI. LISTEN ONLY.",
+      "comment_i18n": {
+        "cs": "Pobřežní stanice Split, Dubrovnik Radio – kanál 07 (coast TX), přístavy + počasí/MSI. JEN POSLECH!",
+        "sk": "Pobrežná stanica Split, Dubrovnik Radio – kanál 07 (coast TX), prístavy + počasie/MSI. LEN POČÚVANIE!"
+      }
+    },
+    {
+      "name": "Coast 19",
+      "rx": 161.55,
+      "mode": "FM",
+      "rx_only": true,
+      "bandwidth": 25,
+      "location": "Rijeka Radio",
+      "comment": "Croatian coast station Rijeka Radio – ch 19 (coast TX), port traffic + weather/MSI. LISTEN ONLY.",
+      "comment_i18n": {
+        "cs": "Pobřežní stanice Rijeka Radio – kanál 19 (coast TX), přístavy + počasí/MSI. JEN POSLECH!",
+        "sk": "Pobrežná stanica Rijeka Radio – kanál 19 (coast TX), prístavy + počasie/MSI. LEN POČÚVANIE!"
+      }
+    },
+    {
+      "name": "Coast 20",
+      "rx": 161.6,
+      "mode": "FM",
+      "rx_only": true,
+      "bandwidth": 25,
+      "location": "Rijeka Radio",
+      "comment": "Croatian coast station Rijeka Radio – ch 20 (coast TX), port traffic + weather/MSI. LISTEN ONLY.",
+      "comment_i18n": {
+        "cs": "Pobřežní stanice Rijeka Radio – kanál 20 (coast TX), přístavy + počasí/MSI. JEN POSLECH!",
+        "sk": "Pobrežná stanica Rijeka Radio – kanál 20 (coast TX), prístavy + počasie/MSI. LEN POČÚVANIE!"
+      }
+    },
+    {
+      "name": "Coast 21",
+      "rx": 161.65,
+      "mode": "FM",
+      "rx_only": true,
+      "bandwidth": 25,
+      "location": "Split Radio",
+      "comment": "Croatian coast station Split Radio – ch 21 (coast TX), port traffic + weather/MSI. LISTEN ONLY.",
+      "comment_i18n": {
+        "cs": "Pobřežní stanice Split Radio – kanál 21 (coast TX), přístavy + počasí/MSI. JEN POSLECH!",
+        "sk": "Pobrežná stanica Split Radio – kanál 21 (coast TX), prístavy + počasie/MSI. LEN POČÚVANIE!"
+      }
+    },
+    {
+      "name": "Coast 23",
+      "rx": 161.75,
+      "mode": "FM",
+      "rx_only": true,
+      "bandwidth": 25,
+      "location": "Rijeka, Split Radio",
+      "comment": "Croatian coast station Rijeka, Split Radio – ch 23 (coast TX), port traffic + weather/MSI. LISTEN ONLY.",
+      "comment_i18n": {
+        "cs": "Pobřežní stanice Rijeka, Split Radio – kanál 23 (coast TX), přístavy + počasí/MSI. JEN POSLECH!",
+        "sk": "Pobrežná stanica Rijeka, Split Radio – kanál 23 (coast TX), prístavy + počasie/MSI. LEN POČÚVANIE!"
+      }
+    },
+    {
+      "name": "Coast 24",
+      "rx": 161.8,
+      "mode": "FM",
+      "rx_only": true,
+      "bandwidth": 25,
+      "location": "Rijeka Radio",
+      "comment": "Croatian coast station Rijeka Radio – ch 24 (coast TX), port traffic + weather/MSI. LISTEN ONLY.",
+      "comment_i18n": {
+        "cs": "Pobřežní stanice Rijeka Radio – kanál 24 (coast TX), přístavy + počasí/MSI. JEN POSLECH!",
+        "sk": "Pobrežná stanica Rijeka Radio – kanál 24 (coast TX), prístavy + počasie/MSI. LEN POČÚVANIE!"
+      }
+    },
+    {
+      "name": "Coast 28",
+      "rx": 162.0,
+      "mode": "FM",
+      "rx_only": true,
+      "bandwidth": 25,
+      "location": "Split, Dubrovnik Radio",
+      "comment": "Croatian coast station Split, Dubrovnik Radio – ch 28 (coast TX), port traffic + weather/MSI. LISTEN ONLY.",
+      "comment_i18n": {
+        "cs": "Pobřežní stanice Split, Dubrovnik Radio – kanál 28 (coast TX), přístavy + počasí/MSI. JEN POSLECH!",
+        "sk": "Pobrežná stanica Split, Dubrovnik Radio – kanál 28 (coast TX), prístavy + počasie/MSI. LEN POČÚVANIE!"
+      }
+    },
+    {
+      "name": "Coast 81",
+      "rx": 161.675,
+      "mode": "FM",
+      "rx_only": true,
+      "bandwidth": 25,
+      "location": "Rijeka, Split Radio",
+      "comment": "Croatian coast station Rijeka, Split Radio – ch 81 (coast TX), port traffic + weather/MSI. LISTEN ONLY.",
+      "comment_i18n": {
+        "cs": "Pobřežní stanice Rijeka, Split Radio – kanál 81 (coast TX), přístavy + počasí/MSI. JEN POSLECH!",
+        "sk": "Pobrežná stanica Rijeka, Split Radio – kanál 81 (coast TX), prístavy + počasie/MSI. LEN POČÚVANIE!"
+      }
+    },
+    {
+      "name": "Coast 84",
+      "rx": 161.825,
+      "mode": "FM",
+      "rx_only": true,
+      "bandwidth": 25,
+      "location": "Split Radio",
+      "comment": "Croatian coast station Split Radio – ch 84 (coast TX), port traffic + weather/MSI. LISTEN ONLY.",
+      "comment_i18n": {
+        "cs": "Pobřežní stanice Split Radio – kanál 84 (coast TX), přístavy + počasí/MSI. JEN POSLECH!",
+        "sk": "Pobrežná stanica Split Radio – kanál 84 (coast TX), prístavy + počasie/MSI. LEN POČÚVANIE!"
+      }
+    },
+    {
+      "name": "Coast 85",
+      "rx": 161.875,
+      "mode": "FM",
+      "rx_only": true,
+      "bandwidth": 25,
+      "location": "Rijeka, Dubrovnik Radio",
+      "comment": "Croatian coast station Rijeka, Dubrovnik Radio – ch 85 (coast TX), port traffic + weather/MSI. LISTEN ONLY.",
+      "comment_i18n": {
+        "cs": "Pobřežní stanice Rijeka, Dubrovnik Radio – kanál 85 (coast TX), přístavy + počasí/MSI. JEN POSLECH!",
+        "sk": "Pobrežná stanica Rijeka, Dubrovnik Radio – kanál 85 (coast TX), prístavy + počasie/MSI. LEN POČÚVANIE!"
+      }
+    }
+  ],
+  "author": {
+    "name": "OK1SIM",
+    "contact": "https://github.com/michalsiman"
+  },
+  "created": "2026-12-15",
+  "updated": "2026-12-15"
+}

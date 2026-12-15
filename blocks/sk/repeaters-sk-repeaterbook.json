@@ -1,0 +1,39 @@
+{
+  "$schema": "https://raw.githubusercontent.com/michalsiman/kreeket-blocks/main/schema/block.schema.json",
+  "format": "kreeket-block",
+  "version": 1,
+  "name": "Repeaters – Slovakia (online, RepeaterBook)",
+  "description": "Live repeater list for Slovakia from RepeaterBook, including coordinates. Needs your personal RepeaterBook token (Settings → Repeaters).",
+  "i18n": {
+    "cs": {
+      "name": "Převaděče – Slovensko (online, RepeaterBook)",
+      "description": "Aktuální seznam převaděčů – Slovensko – z RepeaterBooku, včetně souřadnic. Potřebuje váš osobní RepeaterBook token (Nastavení → Převaděče)."
+    },
+    "sk": {
+      "name": "Prevádzače – Slovensko (online, RepeaterBook)",
+      "description": "Aktuálny zoznam prevádzačov – Slovensko – z RepeaterBooku, vrátane súradníc. Potrebuje váš osobný RepeaterBook token (Nastavenia → Prevádzače)."
+    }
+  },
+  "countries": [
+    "SK"
+  ],
+  "category": "repeater",
+  "tags": [
+    "repeaters",
+    "repeaterbook",
+    "online"
+  ],
+  "source": "https://www.repeaterbook.com",
+  "dynamic": {
+    "provider": "repeaterbook",
+    "params": {
+      "country": "Slovakia"
+    }
+  },
+  "author": {
+    "name": "OK1SIM",
+    "contact": "https://github.com/michalsiman"
+  },
+  "created": "2026-12-15",
+  "updated": "2026-12-15"
+}

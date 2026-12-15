@@ -1,0 +1,155 @@
+{
+  "$schema": "https://raw.githubusercontent.com/michalsiman/kreeket-blocks/main/schema/block.schema.json",
+  "format": "kreeket-block",
+  "version": 1,
+  "name": "Czech shared channels (GP-05/1994)",
+  "description": "Frequencies of the land mobile service designated for shared use by portable radios under the Czech general authorisation. Valid ONLY in the Czech Republic; the max. ERP is given per channel.",
+  "i18n": {
+    "cs": {
+      "name": "Sdílené kanály ČR (GP-05/1994)",
+      "description": "Kmitočty pozemní pohyblivé služby určené pro sdílené používání přenosnými radiostanicemi podle generálního povolení. Platí POUZE na území ČR; u kanálu je uveden max. vyzářený výkon (ERP)."
+    },
+    "sk": {
+      "name": "Zdieľané kanály ČR (GP-05/1994)",
+      "description": "Frekvencie pozemnej pohyblivej služby určené na zdieľané používanie prenosnými rádiostanicami podľa generálneho povolenia. Platí LEN na území ČR; pri kanáli je uvedený max. vyžiarený výkon (ERP)."
+    }
+  },
+  "countries": [
+    "CZ"
+  ],
+  "category": "shared",
+  "tags": [
+    "rsk",
+    "gp-05",
+    "licence-free"
+  ],
+  "source": "ČTÚ general authorisation GP-05/1994",
+  "channels": [
+    {
+      "name": "SD VHF 1",
+      "rx": 172.65,
+      "mode": "NFM",
+      "bandwidth": 12.5,
+      "power": 5,
+      "comment": "Czech shared channel (GP-05/1994) – max 5 W ERP, portable radios only",
+      "comment_i18n": {
+        "cs": "Sdílený kanál ČR (GP-05/1994) – max 5 W ERP, jen přenosné radiostanice",
+        "sk": "Zdieľaný kanál ČR (GP-05/1994) – max 5 W ERP, len prenosné rádiostanice"
+      }
+    },
+    {
+      "name": "SD VHF 2",
+      "rx": 172.95,
+      "mode": "NFM",
+      "bandwidth": 12.5,
+      "power": 5,
+      "comment": "Czech shared channel (GP-05/1994) – max 5 W ERP, portable radios only",
+      "comment_i18n": {
+        "cs": "Sdílený kanál ČR (GP-05/1994) – max 5 W ERP, jen přenosné radiostanice",
+        "sk": "Zdieľaný kanál ČR (GP-05/1994) – max 5 W ERP, len prenosné rádiostanice"
+      }
+    },
+    {
+      "name": "SD VHF 3",
+      "rx": 172.975,
+      "mode": "NFM",
+      "bandwidth": 12.5,
+      "power": 5,
+      "comment": "Czech shared channel (GP-05/1994) – max 5 W ERP, portable radios only",
+      "comment_i18n": {
+        "cs": "Sdílený kanál ČR (GP-05/1994) – max 5 W ERP, jen přenosné radiostanice",
+        "sk": "Zdieľaný kanál ČR (GP-05/1994) – max 5 W ERP, len prenosné rádiostanice"
+      }
+    },
+    {
+      "name": "SD VHF 4",
+      "rx": 172.725,
+      "mode": "NFM",
+      "bandwidth": 12.5,
+      "power": 1,
+      "comment": "Czech shared channel (GP-05/1994) – max 1 W ERP, portable radios only",
+      "comment_i18n": {
+        "cs": "Sdílený kanál ČR (GP-05/1994) – max 1 W ERP, jen přenosné radiostanice",
+        "sk": "Zdieľaný kanál ČR (GP-05/1994) – max 1 W ERP, len prenosné rádiostanice"
+      }
+    },
+    {
+      "name": "SD VHF 5",
+      "rx": 173.05,
+      "mode": "NFM",
+      "bandwidth": 12.5,
+      "power": 1,
+      "comment": "Czech shared channel (GP-05/1994) – max 1 W ERP, portable radios only",
+      "comment_i18n": {
+        "cs": "Sdílený kanál ČR (GP-05/1994) – max 1 W ERP, jen přenosné radiostanice",
+        "sk": "Zdieľaný kanál ČR (GP-05/1994) – max 1 W ERP, len prenosné rádiostanice"
+      }
+    },
+    {
+      "name": "SD UHF 1",
+      "rx": 448.49,
+      "mode": "NFM",
+      "bandwidth": 12.5,
+      "power": 4,
+      "comment": "Czech shared channel (GP-05/1994) – max 4 W ERP, portable radios only",
+      "comment_i18n": {
+        "cs": "Sdílený kanál ČR (GP-05/1994) – max 4 W ERP, jen přenosné radiostanice",
+        "sk": "Zdieľaný kanál ČR (GP-05/1994) – max 4 W ERP, len prenosné rádiostanice"
+      }
+    },
+    {
+      "name": "SD UHF 2",
+      "rx": 448.57,
+      "mode": "NFM",
+      "bandwidth": 12.5,
+      "power": 4,
+      "comment": "Czech shared channel (GP-05/1994) – max 4 W ERP, portable radios only",
+      "comment_i18n": {
+        "cs": "Sdílený kanál ČR (GP-05/1994) – max 4 W ERP, jen přenosné radiostanice",
+        "sk": "Zdieľaný kanál ČR (GP-05/1994) – max 4 W ERP, len prenosné rádiostanice"
+      }
+    },
+    {
+      "name": "SD UHF 3",
+      "rx": 448.61,
+      "mode": "NFM",
+      "bandwidth": 12.5,
+      "power": 4,
+      "comment": "Czech shared channel (GP-05/1994) – max 4 W ERP, portable radios only",
+      "comment_i18n": {
+        "cs": "Sdílený kanál ČR (GP-05/1994) – max 4 W ERP, jen přenosné radiostanice",
+        "sk": "Zdieľaný kanál ČR (GP-05/1994) – max 4 W ERP, len prenosné rádiostanice"
+      }
+    },
+    {
+      "name": "SD UHF 4",
+      "rx": 449.77,
+      "mode": "NFM",
+      "bandwidth": 12.5,
+      "power": 1,
+      "comment": "Czech shared channel (GP-05/1994) – max 1 W ERP, portable radios only",
+      "comment_i18n": {
+        "cs": "Sdílený kanál ČR (GP-05/1994) – max 1 W ERP, jen přenosné radiostanice",
+        "sk": "Zdieľaný kanál ČR (GP-05/1994) – max 1 W ERP, len prenosné rádiostanice"
+      }
+    },
+    {
+      "name": "SD UHF 5",
+      "rx": 449.81,
+      "mode": "NFM",
+      "bandwidth": 12.5,
+      "power": 1,
+      "comment": "Czech shared channel (GP-05/1994) – max 1 W ERP, portable radios only",
+      "comment_i18n": {
+        "cs": "Sdílený kanál ČR (GP-05/1994) – max 1 W ERP, jen přenosné radiostanice",
+        "sk": "Zdieľaný kanál ČR (GP-05/1994) – max 1 W ERP, len prenosné rádiostanice"
+      }
+    }
+  ],
+  "author": {
+    "name": "OK1SIM",
+    "contact": "https://github.com/michalsiman"
+  },
+  "created": "2026-12-15",
+  "updated": "2026-12-15"
+}

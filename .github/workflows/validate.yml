@@ -1,0 +1,34 @@
+name: Validate blocks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate block files (KREEKET rules, strict)
+        run: python tools/kreeket_block.py
+      - name: Validate the template too
+        run: python tools/kreeket_block.py templates/block-template.json
+      - name: Check against JSON Schema
+        run: |
+          pip install --quiet jsonschema
+          python - <<'PY'
+          import glob, json, sys, jsonschema
+          schema = json.load(open("schema/block.schema.json"))
+          v = jsonschema.Draft202012Validator(schema)
+          bad = 0
+          for f in sorted(glob.glob("blocks/**/*.json", recursive=True)):
+              errs = list(v.iter_errors(json.load(open(f, encoding="utf-8"))))
+              for e in errs:
+                  print(f"{f}: {e.message}")
+              bad += bool(errs)
+          sys.exit(1 if bad else 0)
+          PY

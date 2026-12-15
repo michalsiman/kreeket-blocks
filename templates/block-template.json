@@ -1,0 +1,47 @@
+{
+  "$schema": "https://raw.githubusercontent.com/michalsiman/kreeket-blocks/main/schema/block.schema.json",
+  "format": "kreeket-block",
+  "version": 1,
+  "name": "My block name (in English)",
+  "description": "What the channels are for, who may transmit on them, any caveats.",
+  "i18n": {
+    "cs": {"name": "Název bloku česky", "description": "Popis česky."}
+  },
+  "countries": ["CZ"],
+  "category": "repeater",
+  "tags": ["repeaters", "example"],
+  "author": {"name": "Your name or callsign", "contact": "https://github.com/your-account"},
+  "created": "2026-12-15",
+  "updated": "2026-12-15",
+  "source": "https://where-the-data-comes-from.example",
+  "channels": [
+    {
+      "name": "Simplex",
+      "rx": 145.500,
+      "mode": "FM",
+      "bandwidth": 12.5,
+      "comment": "Plain simplex channel"
+    },
+    {
+      "name": "Repeater",
+      "rx": 145.600,
+      "tx": 145.000,
+      "mode": "FM",
+      "tone_tx": 88.5,
+      "power": "high",
+      "comment": "Repeater with CTCSS 88.5 Hz on transmit",
+      "location": "Hill top",
+      "lat": 50.0870,
+      "lon": 14.4210
+    },
+    {
+      "name": "Tower",
+      "rx": 134.560,
+      "mode": "AM",
+      "bandwidth": 8.33,
+      "rx_only": true,
+      "comment": "Airport tower – listen only",
+      "locator": "JO70bc"
+    }
+  ]
+}

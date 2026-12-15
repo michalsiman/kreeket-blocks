@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/michalsiman/kreeket-blocks/main/schema/block.schema.json",
+  "title": "KREEKET channel block",
+  "description": "One block of radio channels for KREEKET (format kreeket-block, version 1). The authoritative check is tools/kreeket_block.py.",
+  "type": "object",
+  "required": ["format", "version", "name", "countries", "author", "created", "updated"],
+  "additionalProperties": false,
+  "oneOf": [
+    {"required": ["channels"], "not": {"required": ["dynamic"]}},
+    {"required": ["dynamic"], "not": {"required": ["channels"]}}
+  ],
+  "properties": {
+    "$schema": {"type": "string"},
+    "format": {"const": "kreeket-block"},
+    "version": {"const": 1},
+    "name": {"type": "string", "minLength": 1, "maxLength": 80, "description": "Block name in English."},
+    "description": {"type": "string", "maxLength": 500},
+    "i18n": {
+      "type": "object",
+      "description": "Translations of name/description, keyed by 2-letter language code (cs, sk, de…).",
+      "propertyNames": {"pattern": "^[a-z]{2}$"},
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "name": {"type": "string", "maxLength": 80},
+          "description": {"type": "string", "maxLength": 500}
+        }
+      }
+    },
+    "countries": {
+      "description": "Where the block applies: \"all\", ISO 3166-1 alpha-2 codes (CZ, SK…) or the groups EU / CEPT. A comma-separated string is accepted too.",
+      "oneOf": [
+        {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": "^(all|[A-Za-z]{2}|EU|CEPT)$"}},
+        {"type": "string", "pattern": "^\\s*(all|[A-Za-z]{2}|EU|CEPT)(\\s*,\\s*([A-Za-z]{2}|EU|CEPT))*\\s*$"}
+      ]
+    },
+    "category": {
+      "enum": ["amateur", "repeater", "pmr", "cb", "shared", "marine", "aviation", "emergency", "weather", "satellite", "railway", "broadcast", "other"]
+    },
+    "tags": {"type": "array", "items": {"type": "string"}},
+    "author": {
+      "type": "object",
+      "required": ["name", "contact"],
+      "additionalProperties": false,
+      "properties": {
+        "name": {"type": "string", "minLength": 1, "maxLength": 80, "description": "Name or callsign of the author/maintainer."},
+        "contact": {"type": "string", "minLength": 1, "maxLength": 200, "description": "How to reach the author: GitHub profile URL, web page or e-mail."}
+      }
+    },
+    "created": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "Date the block was created (YYYY-MM-DD)."},
+    "updated": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "Date of the last content change (YYYY-MM-DD)."},
+    "source": {"type": "string", "maxLength": 300, "description": "Where the data comes from (URL or reference)."},
+    "license": {"type": "string", "maxLength": 60},
+    "channels": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 2000,
+      "items": {"$ref": "#/$defs/channel"}
+    },
+    "dynamic": {
+      "type": "object",
+      "description": "Online block: channels come live from a provider built into KREEKET.",
+      "required": ["provider"],
+      "additionalProperties": false,
+      "properties": {
+        "provider": {"enum": ["smoce-cz-repeaters", "repeaterbook"]},
+        "params": {"type": "object"}
+      }
+    }
+  },
+  "$defs": {
+    "tone": {
+      "description": "CTCSS tone in Hz (e.g. 88.5) or DCS code like \"D023N\" (N = normal, I = inverted).",
+      "oneOf": [
+        {"type": "number"},
+        {"type": "string", "pattern": "^[Dd]\\d{3}[NnIi]?$"}
+      ]
+    },
+    "channel": {
+      "type": "object",
+      "required": ["name", "rx"],
+      "additionalProperties": false,
+      "properties": {
+        "name": {"type": "string", "minLength": 1, "maxLength": 40},
+        "rx": {"type": "number", "exclusiveMinimum": 0, "description": "Receive frequency in MHz."},
+        "tx": {"type": "number", "exclusiveMinimum": 0, "description": "Transmit frequency in MHz (omit for simplex)."},
+        "rx_only": {"type": "boolean", "description": "Listen only – transmitting is disabled when written to a radio."},
+        "mode": {"enum": ["FM", "NFM", "WFM", "AM", "NAM", "USB", "LSB", "CW", "DV", "DMR", "DN", "P25", "NXDN", "DIG", "PKT", "RTTY"]},
+        "bandwidth": {"type": "number", "exclusiveMinimum": 0, "maximum": 500, "description": "Channel bandwidth in kHz (12.5 turns FM into NFM)."},
+        "power": {
+          "description": "Watts (number, \"5 W\", \"500 mW\") or min / low / mid / high / max.",
+          "oneOf": [{"type": "number"}, {"type": "string"}]
+        },
+        "tone_tx": {"$ref": "#/$defs/tone"},
+        "tone_rx": {"$ref": "#/$defs/tone"},
+        "comment": {"type": "string", "maxLength": 200},
+        "comment_i18n": {"type": "object", "propertyNames": {"pattern": "^[a-z]{2}$"}, "additionalProperties": {"type": "string"}},
+        "lat": {"type": "number", "minimum": -90, "maximum": 90, "description": "Latitude (WGS84) of a fixed station."},
+        "lon": {"type": "number", "minimum": -180, "maximum": 180, "description": "Longitude (WGS84) of a fixed station."},
+        "locator": {"type": "string", "pattern": "^[A-Ra-r]{2}([0-9]{2}([A-Xa-x]{2}([0-9]{2})?)?)?$", "description": "Maidenhead locator (alternative to lat/lon)."},
+        "location": {"type": "string", "maxLength": 120, "description": "Place name (e.g. airport, repeater site)."}
+      }
+    }
+  }
+}
