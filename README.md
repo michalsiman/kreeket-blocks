@@ -34,7 +34,7 @@ check tells you if anything is wrong. See [How to add a block](#how-to-add-a-blo
 | [international/pmr446.json](blocks/international/pmr446.json) | PMR446 (16 analogue channels) | CEPT |
 | [international/cb-27mhz-cept.json](blocks/international/cb-27mhz-cept.json) | CB 27 MHz (40 channels, CEPT) | CEPT |
 | [international/marine-vhf.json](blocks/international/marine-vhf.json) | Marine VHF – international simplex channels (listen only) | all |
-| [cz/shared-channels-cz.json](blocks/cz/shared-channels-cz.json) | Czech shared channels (GP-05/1994) | CZ |
+| [cz/shared-channels-cz.json](blocks/cz/shared-channels-cz.json) | Czech shared channels (VO-R/16/05.2020-6) | CZ |
 | [cz/fire-service-hzs-cz.json](blocks/cz/fire-service-hzs-cz.json) | Czech fire service HZS (listen only) | CZ |
 | [cz/airport-lkpr-praha.json](blocks/cz/airport-lkpr-praha.json) | Prague airport LKPR – ATC (listen only, with coordinates) | CZ |
 | [cz/repeaters-cz-online.json](blocks/cz/repeaters-cz-online.json) | Czech repeaters – **online** (prevadece.smoce.net) | CZ |
